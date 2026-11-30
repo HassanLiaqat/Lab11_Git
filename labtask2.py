@@ -17,7 +17,7 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 total_mb = file_count * average_size_mb*backup_files
 total_gb = total_mb / 1024
-total_megabits = total_mb * 8
+total_megabits = total_mb * 9
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
  
